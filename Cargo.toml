@@ -1,0 +1,29 @@
+[package]
+name = "tree-sitter-perl-next"
+version = "0.1.0"
+edition = "2024"
+license = "MIT or Apache-2.0"
+description = "Perl grammar for tree-sitter, compatible with tree-sitter 0.25+"
+keywords = ["tree-sitter", "perl", "parsing", "syntax", "grammar"]
+categories = ["parsing", "text-editors"]
+include = ["src/**/*", "queries/*", "build.rs", "LICENSE*", "README.md"]
+repository = "https://github.com/PRRPCHT/tree-sitter-perl-next"
+homepage = "https://github.com/PRRPCHT/tree-sitter-perl-next"
+documentation = "https://docs.rs/tree-sitter-perl-next"
+readme = "README.md"
+
+[package.metadata.docs.rs]
+all-features = true
+targets = ["x86_64-unknown-linux-gnu"]
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+tree-sitter-language = "0.1.7"
+
+[build-dependencies]
+cc = "1.2.55"
+
+[dev-dependencies]
+tree-sitter = "0.26.5"
